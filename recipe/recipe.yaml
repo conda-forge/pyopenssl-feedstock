@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 26.4.0
+  version: "26.5.1"
 
 package:
   name: pyopenssl
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pyOpenSSL/pyopenssl-${{ version }}.tar.gz
-  sha256: 28dfcce0162b9211413e26dfbfdf1d24317fbeba18fc93c12400a1856b2a0bc7
+  sha256: 390635a570ced549027a8cad18315b2a08c6c6fa06a71d6ad0cd3bb40bb1fcaa
 
 build:
   number: 0
@@ -23,7 +23,7 @@ requirements:
     - setuptools
   run:
     - python >=${{ python_min }}
-    - cryptography >=49.0.0,<51
+    - cryptography >=49.0.0,<52
     - typing_extensions >=4.9
 tests:
   - python:
@@ -32,7 +32,9 @@ tests:
         - OpenSSL.crypto
         - OpenSSL.rand
         - OpenSSL.SSL
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
   - files:
       source:
         - tests/*
