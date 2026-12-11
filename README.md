@@ -198,7 +198,6 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
-* [@goanpeca](https://github.com/goanpeca/)
 * [@h-vetinari](https://github.com/h-vetinari/)
 * [@janjagusch](https://github.com/janjagusch/)
 * [@nehaljwani](https://github.com/nehaljwani/)
